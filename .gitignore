@@ -1,0 +1,58 @@
+# ==============================
+# 1. Maven Build Artifacts
+# ==============================
+/target/
+*.log
+
+# ==============================
+# 2. Maven Wrapper (kecuali file script)
+# ==============================
+# abaikan JAR wrapper yang didownload
+.mvn/wrapper/maven-wrapper.jar
+# Abaikan folder .mvn/ jika ada file lain di dalamnya yang tidak perlu di commit
+# .mvn/
+
+
+# ==============================
+# 3. IDE Metadata dan Konfigurasi
+# ==============================
+
+### STS (Eclipse) ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+# ==============================
+# 4. Java JRE / OS Files
+# ==============================
+# Java Class Files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Operating System Files
+.DS_Store
+Thumbs.db
